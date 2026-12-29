@@ -1,0 +1,1987 @@
+{
+ "片名": "好豆",
+ "一句话": "看戏回来的半夜，孩子们在船上煮了一锅豆，小禾偷偷给桥头等她的妈妈留了一把。",
+ "格式": {
+  "类型": "单片",
+  "秒": [
+   80,
+   105
+  ],
+  "画幅": "16:9",
+  "用途": "抖音横屏",
+  "允许文字": false
+ },
+ "来源": {
+  "书名": "社戏",
+  "作者": "鲁迅",
+  "去世年": 1936,
+  "译者": null,
+  "出处": "https://zh.wikisource.org/wiki/社戲",
+  "正文文件": "正文.txt"
+ },
+ "改编": {
+  "适合度": {
+   "画面": 5,
+   "传递物": 5,
+   "天气和光": 5,
+   "群像": 5,
+   "手和吃": 4,
+   "安静的结尾": 3,
+   "不靠悲惨": 5
+  },
+  "核心": "戏其实不好看，好的是那一夜和那群人。",
+  "切入点": "全村的船都出去了，小禾新衣服白穿了。",
+  "保留": [
+   {
+    "原文": "我写包票！",
+    "镜": [
+     5
+    ]
+   },
+   {
+    "原文": "在桥石上一磕，退后几尺",
+    "镜": [
+     6
+    ]
+   },
+   {
+    "原文": "左右都是碧绿的豆麦田地的河流中",
+    "镜": [
+     8
+    ]
+   },
+   {
+    "原文": "仿佛是踊跃的铁的兽脊似的",
+    "镜": [
+     8
+    ]
+   },
+   {
+    "原文": "那声音大概是横笛，宛转，悠扬",
+    "镜": [
+     11
+    ]
+   },
+   {
+    "原文": "漂渺得像一座仙山楼阁，满被红霞罩着了",
+    "镜": [
+     12,
+     15
+    ]
+   },
+   {
+    "原文": "就像一条大白鱼背着一群孩子在浪花里蹿",
+    "镜": [
+     15
+    ]
+   },
+   {
+    "原文": "偷我们的罢，我们的大得多呢",
+    "镜": [
+     17
+    ]
+   },
+   {
+    "原文": "都围起来用手撮着吃",
+    "镜": [
+     21
+    ]
+   },
+   {
+    "原文": "桥脚上站着一个人，却是我的母亲",
+    "镜": [
+     23
+    ]
+   },
+   {
+    "原文": "豆可中吃呢",
+    "镜": [
+     25
+    ]
+   }
+  ],
+  "删": [
+   {
+    "什么": "开头在北京两次看戏",
+    "为什么": "是大人的烦躁，和那一夜不是一个味道"
+   },
+   {
+    "什么": "掘蚯蚓、钓虾、放牛",
+    "为什么": "好看，但和豆子没关系，留给别的集"
+   },
+   {
+    "什么": "台上的铁头老生、老旦，孩子们骂戏",
+    "为什么": "压成一镜，戏不是重点"
+   },
+   {
+    "什么": "六一公公夸小禾将来中状元",
+    "为什么": "那是给大人听的话"
+   }
+  ],
+  "改": [
+   {
+    "什么": "迅哥儿改成九岁女孩小禾",
+    "为什么": "这个系列的主角是小女孩；她来外婆家做客的身份不变"
+   },
+   {
+    "什么": "从清末挪到民国初年",
+    "为什么": "男孩子不用留辫子，衣服颜色也能活泼一点"
+   },
+   {
+    "什么": "十几个少年合成五个",
+    "为什么": "一个画面里每人都要看得清、有活干"
+   },
+   {
+    "什么": "台词全换成现在孩子说的大白话",
+    "为什么": "原文的“写包票”“豆可中吃”现在很多人听不懂；事情照旧，说法换掉"
+   },
+   {
+    "什么": "叫好的老渔父和六一公公合成一个人",
+    "为什么": "两个白胡子老人作用一样，观众分不清；合成一个，看戏时露面、夜里撞见偷豆、早上来问，前后才接得上"
+   }
+  ],
+  "加": [
+   {
+    "什么": "小禾用箬叶包一把豆留给妈妈",
+    "为什么": "原文妈妈在桥头等到三更，让这份惦记有个回答"
+   },
+   {
+    "什么": "小白狗年糕",
+    "为什么": "船上多一个会动的小东西，也让阿圆有伴"
+   },
+   {
+    "什么": "妈妈的灯笼只剩一小截蜡烛",
+    "为什么": "不说话就知道她等了多久"
+   }
+  ]
+ },
+ "四句话": {
+  "传递物": "dou",
+  "天气": "傍晚起风，半夜满月，清早薄雾",
+  "最后一个人": "妈妈",
+  "片名": "好豆"
+ },
+ "导演": {
+  "主题": "惦记别人的人，也有人惦记。",
+  "看完的感觉": "想给家里人留一口好吃的。",
+  "最高点": 21,
+  "留白": [
+   9,
+   21,
+   27
+  ],
+  "情绪": [
+   {
+    "段": "1 天气",
+    "镜": [
+     1
+    ],
+    "强度": 3,
+    "感觉": "风来了，船没了"
+   },
+   {
+    "段": "2 等船",
+    "镜": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "强度": 5,
+    "感觉": "委屈，一下子有救"
+   },
+   {
+    "段": "3 夜航看戏",
+    "镜": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "强度": 7,
+    "感觉": "越走越像做梦"
+   },
+   {
+    "段": "4 偷豆",
+    "镜": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "强度": 5,
+    "感觉": "累了，饿了，手忙脚乱"
+   },
+   {
+    "段": "5 吃豆",
+    "镜": [
+     21,
+     22
+    ],
+    "强度": 9,
+    "感觉": "什么都不说，真香"
+   },
+   {
+    "段": "6 桥头和清早",
+    "镜": [
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "强度": 6,
+    "感觉": "有人在等，有东西给她"
+   }
+  ]
+ },
+ "角色": {
+  "xiaohe": {
+   "名": "小禾",
+   "称呼": "红头绳的小女孩",
+   "性别": "女",
+   "岁": 9,
+   "身高": 132,
+   "头身": 3.5,
+   "戏份": "主角",
+   "主色": "#F6E7C4",
+   "轮廓": "两个圈圈辫，宽袖短衫",
+   "长相词": "a small nine-year-old girl with black hair in two looped braids tied with vermilion yarn, a tiny sprig of violet chinaberry flowers tucked in the loop on her own right side, straight short bangs",
+   "衣服词": "a cream side-fastening jacket with wide elbow-length sleeves, scalloped coral edging and three little green bean pods embroidered at the hem, coral cropped trousers, green cloth shoes",
+   "小毛病": "一着急就捻头绳",
+   "声音": "清亮的动画小女孩声，咬字清楚",
+   "设定图": "set/孩子.jpg"
+  },
+  "shuangxi": {
+   "名": "双喜",
+   "称呼": "戴草帽的瘦高男孩",
+   "性别": "男",
+   "岁": 12,
+   "身高": 148,
+   "头身": 4,
+   "戏份": "重要",
+   "主色": "#2F66B0",
+   "轮廓": "瘦高，草帽推在脑后",
+   "长相词": "a lanky twelve-year-old boy with short spiky black hair and a round straw hat pushed far back on his head",
+   "衣服词": "a cobalt-blue sleeveless side-tied vest with a white collar band, rolled grey-blue trousers, a yellow rope belt, brown cloth sandals",
+   "小毛病": "说大话前先把草帽往后推",
+   "声音": "爽快的动画少年声，嗓音略低，有点沙，干脆利落，像热血少年漫画的小主角",
+   "设定图": "set/孩子.jpg"
+  },
+  "afa": {
+   "名": "阿发",
+   "称呼": "圆脸的胖男孩",
+   "性别": "男",
+   "岁": 10,
+   "身高": 136,
+   "头身": 3.5,
+   "戏份": "重要",
+   "主色": "#5FA043",
+   "轮廓": "圆胖，头顶一撮翘发",
+   "长相词": "a chubby round ten-year-old boy with a very round face, a shaved head with one upright tuft of black hair on top",
+   "衣服词": "a leaf-green short-sleeved jacket with a row of big wooden buttons, brown knee-length trousers, bare feet",
+   "小毛病": "想事情就搓后脑勺",
+   "声音": "憨厚的动画小胖子声，嗓音厚，音调低，慢半拍，大大咧咧",
+   "设定图": "set/孩子.jpg"
+  },
+  "guisheng": {
+   "名": "桂生",
+   "称呼": "大耳朵的男孩",
+   "性别": "男",
+   "岁": 10,
+   "身高": 138,
+   "头身": 3.5,
+   "戏份": "重要",
+   "主色": "#8B5FB0",
+   "轮廓": "细脖子，两只招风耳",
+   "长相词": "a skinny ten-year-old boy with large sticking-out ears, a bowl haircut and a missing front tooth",
+   "衣服词": "a violet jacket with a row of small dark buttons, two patch pockets and both sleeves rolled up, sand-coloured cropped trousers with one neat square turquoise patch with stitched edges on his right knee, white socks and black cloth shoes",
+   "小毛病": "一说话就踮脚",
+   "声音": "机灵调皮的动画小男孩声，嗓音低一点，略带沙哑，干脆利落",
+   "设定图": "set/孩子.jpg"
+  },
+  "ayuan": {
+   "名": "阿圆",
+   "称呼": "最小的娃娃",
+   "性别": "女",
+   "岁": 5,
+   "身高": 106,
+   "头身": 3,
+   "戏份": "配角",
+   "主色": "#E9B22E",
+   "轮廓": "最矮，头顶一根朝天竖着的冲天辫",
+   "长相词": "a tiny five-year-old girl with one short upright ponytail like a sprout on top of her head and very chubby cheeks",
+   "衣服词": "a marigold-yellow padded smock with a red pocket, loose turquoise trousers, little black cloth shoes",
+   "小毛病": "手里有什么都往嘴里送",
+   "声音": "奶声奶气的动画幼儿声",
+   "设定图": "set/孩子.jpg"
+  },
+  "mama": {
+   "名": "妈妈",
+   "称呼": "提灯笼的妈妈",
+   "性别": "女",
+   "岁": 32,
+   "身高": 160,
+   "头身": 5,
+   "戏份": "重要",
+   "主色": "#4E9A94",
+   "轮廓": "高，低发髻，白围裙",
+   "长相词": "a gentle slim woman of thirty-two with black hair in a low round bun held by a silver leaf pin",
+   "衣服词": "a lake-green side-buttoned jacket with white piping and a single white line at each cuff and one small brown button sewn on with white thread on her right cuff, a long dark plum skirt, a white apron, black cloth shoes",
+   "小毛病": "担心的时候理袖口",
+   "声音": "成年女性，音调中低的温柔动画妈妈声，气息轻，不喊叫",
+   "设定图": "set/大人.jpg"
+  },
+  "waipo": {
+   "名": "外婆",
+   "称呼": "银发的外婆",
+   "性别": "女",
+   "岁": 66,
+   "身高": 125,
+   "头身": 5,
+   "戏份": "配角",
+   "主色": "#B9657D",
+   "轮廓": "矮，微驼，银白小髻",
+   "长相词": "a tiny plump grandmother with silver hair in a small bun, crescent smiling eyes and a slightly bent back",
+   "衣服词": "a dusty-rose jacket with dark blue trim and a row of dark blue knot buttons, black trousers, tiny embroidered shoes",
+   "小毛病": "笑起来用蒲扇挡嘴",
+   "声音": "慈祥的动画老奶奶声",
+   "设定图": "set/大人.jpg"
+  },
+  "liuyi": {
+   "名": "六一公公",
+   "称呼": "白胡子公公",
+   "性别": "男",
+   "岁": 70,
+   "身高": 163,
+   "头身": 5,
+   "戏份": "重要",
+   "主色": "#C8623C",
+   "轮廓": "白长胡子，斗笠背在背上",
+   "长相词": "a cheerful old farmer with a long white beard, bushy white eyebrows, crescent smiling eyes and a wide bamboo hat hanging on his back",
+   "衣服词": "a brick-orange open jacket with a row of small buttons, patch pockets and turned-back tan cuffs over a cream undershirt, rolled navy trousers, straw sandals",
+   "小毛病": "得意就翘大拇指",
+   "声音": "男性，低沉沙哑的动画老爷爷声，慢悠悠，带笑，不喊叫",
+   "设定图": "set/大人.jpg"
+  },
+  "wusheng": {
+   "名": "翻筋斗的武生",
+   "称呼": "翻筋斗的武生",
+   "性别": "男",
+   "岁": 25,
+   "身高": 170,
+   "头身": 5,
+   "戏份": "配角",
+   "主色": "#D8432E",
+   "轮廓": "头上两根长翎子，一排小旗",
+   "长相词": "an opera acrobat with a painted red-and-white face, two very long curved pheasant feathers and four small cream flags on his back",
+   "衣服词": "a vermilion and gold opera costume, tan boots with white soles",
+   "小毛病": "落地必跺一脚",
+   "声音": "不说话",
+   "设定图": "set/大人.jpg"
+  },
+  "gou": {
+   "名": "小白狗年糕",
+   "称呼": "小白狗",
+   "岁": 2,
+   "身高": 30,
+   "头身": 2,
+   "戏份": "动物",
+   "主色": "#F4F0E6",
+   "轮廓": "一团圆，卷尾巴",
+   "长相词": "a small round white puppy with a curled tail and a brown right ear (on its own right side) and a white left ear",
+   "衣服词": "a plain blue cloth collar",
+   "小毛病": "看见吃的就歪头",
+   "声音": "细细的哼",
+   "设定图": "set/孩子.jpg"
+  },
+  "yazi": {
+   "名": "鸭子",
+   "称呼": "几只麻鸭",
+   "岁": 1,
+   "身高": 30,
+   "头身": 2,
+   "戏份": "动物",
+   "主色": "#A8794A",
+   "轮廓": "一串扁嘴",
+   "长相词": "three speckled brown ducks swimming in a line",
+   "衣服词": "only their own feathers",
+   "小毛病": "排队走，最后一只总掉队",
+   "声音": "嘎嘎两声",
+   "设定图": "set/鸭子.jpg"
+  }
+ },
+ "道具": {
+  "dou": {
+   "名": "罗汉豆",
+   "大小": "手持",
+   "尺寸": "豆荚长 10 厘米，豆粒像拇指盖",
+   "样子词": "plump broad beans",
+   "记号": [
+    "豆荚肥厚翠绿",
+    "豆粒扁圆，青绿发亮",
+    "豆边凹进去一点点"
+   ],
+   "记号词": [
+    "fat fresh green pods",
+    "bright green flat ovals",
+    "a slight dent on one side"
+   ],
+   "材质": "鲜豆",
+   "状态": {
+    "长在地里": "still hanging as fat green pods among grey-green leaves and small black-and-white flowers",
+    "带荚": "in fat fresh green pods",
+    "剥好": "shelled, bright green flat ovals",
+    "煮熟": "boiled, soft bright green, a slight dent on one side, steaming",
+    "箬叶包着": "a small handful wrapped in one long folded green bamboo leaf tied with vermilion yarn"
+   },
+   "设定图": "set/道具.jpg"
+  },
+  "chuan": {
+   "名": "白篷船",
+   "大小": "家具",
+   "尺寸": "长约 9 米，能坐十来个人",
+   "样子词": "a long slender wooden canal boat with a low arched cream-white woven canopy over the middle patched once with a square of blue cloth, a green-painted upturned bow with one plain red stripe, and one long sculling oar at the stern",
+   "记号": [
+    "奶白拱篷，补过一块蓝布",
+    "船头漆绿，一道红线",
+    "船尾一枝长橹"
+   ],
+   "记号词": [
+    "patched once with a square of blue cloth",
+    "green-painted upturned bow with one plain red stripe",
+    "one long sculling oar at the stern"
+   ],
+   "材质": "木头和竹篾",
+   "状态": {
+    "空着靠岸": "moored and empty",
+    "载着孩子": "carrying the children"
+   },
+   "设定图": "set/道具.jpg"
+  },
+  "denglong": {
+   "名": "灯笼",
+   "大小": "手持",
+   "尺寸": "像个西瓜",
+   "样子词": "a small round plain paper lantern on a short bamboo handle wound with red yarn, with one thin dark-brown rim around the top and one around the bottom",
+   "记号": [
+    "素白纸面，没有字",
+    "竹把手缠红线",
+    "上下各一圈深棕边"
+   ],
+   "记号词": [
+    "plain paper lantern",
+    "bamboo handle wound with red yarn",
+    "thin dark-brown rim around the top and one around the bottom"
+   ],
+   "材质": "纸和竹",
+   "状态": {
+    "亮着": "glowing soft amber",
+    "快烧完": "glowing dim and low, its candle burnt down to a short stub"
+   },
+   "设定图": "set/道具.jpg"
+  },
+  "guo": {
+   "名": "泥炉和铁锅",
+   "大小": "桌面",
+   "尺寸": "炉子到孩子膝盖，锅口两掌宽",
+   "样子词": "a small round red-clay stove with square notches around its rim, holding a wide shallow black iron pot with two little ear handles, a small square fire mouth in front",
+   "记号": [
+    "红泥炉，炉沿一圈豁口",
+    "黑铁锅，两个小耳朵",
+    "前面开着一个方炉口"
+   ],
+   "记号词": [
+    "red-clay stove with square notches around its rim",
+    "iron pot with two little ear handles",
+    "a small square fire mouth in front"
+   ],
+   "材质": "陶和铁",
+   "状态": {
+    "刚生火": "with a young orange fire just catching in its mouth",
+    "煮着豆": "with a low orange fire, the pot full of steaming green beans",
+    "空锅": "cold and empty"
+   },
+   "设定图": "set/道具.jpg"
+  },
+  "wan": {
+   "名": "蓝边大碗",
+   "大小": "手持",
+   "尺寸": "两只手才捧得住",
+   "样子词": "a big white rice bowl with one cobalt-blue rim line a tiny blue fish painted on its side and a short round foot",
+   "记号": [
+    "一圈蓝边",
+    "画着一条小蓝鱼",
+    "碗底一圈小矮脚"
+   ],
+   "记号词": [
+    "one cobalt-blue rim line",
+    "a tiny blue fish painted on its side",
+    "a short round foot"
+   ],
+   "材质": "粗瓷",
+   "状态": {
+    "装生豆": "half full of shelled raw green beans",
+    "装熟豆": "heaped with steaming boiled green beans"
+   },
+   "设定图": "set/道具.jpg"
+  }
+ },
+ "场景": {
+  "桥头": {
+   "地点": "平桥村埠头，浙东水乡，民国初年，农历四月半",
+   "平面图": "石拱桥在画面右边，河横着流，石阶从中间下到水里，外婆家的白墙在左后方，苦楝树在石阶左边",
+   "主光": "傍晚太阳在右后方桥后；半夜月亮在右上；清早太阳在右前方",
+   "记号物": [
+    "石拱桥，长着青苔",
+    "开紫花的苦楝树",
+    "石阶上的木水桶",
+    "中间屋门两边的红纸条",
+    "中间屋侧墙上的一扇小窗",
+    "桥左边一排三间屋：花树后、红纸条、木板门面各一间"
+   ],
+   "记号词": [
+    "mossy round-arched stone bridge",
+    "chinaberry tree full of tiny violet flowers",
+    "exactly one wooden bucket on a step",
+    "narrow red paper strip on each side of the door",
+    "one small dark window in its side wall",
+    "exactly three houses in a row left of the bridge"
+   ],
+   "词": "A small canal village landing in the Zhejiang water country of the 1910s: wide worn stone steps going down into the water, a mossy round-arched stone bridge on the right, a whitewashed house with grey roof tiles behind on the left, a chinaberry tree full of tiny violet flowers beside the steps, exactly one wooden bucket on a step, one narrow red paper strip on each side of the door of the middle house, one small dark window in its side wall, exactly three houses in a row left of the bridge: one behind the tree, one with the paper strips, one with a dark wooden panel front.",
+   "设定图": "set/景_桥头.png"
+  },
+  "夜河": {
+   "地点": "平桥到赵庄的河",
+   "平面图": "河从左往右贯穿，两边是豆田麦田，远处一排起伏的山，月亮在左上",
+   "主光": "月亮在左上",
+   "记号物": [
+    "一排像兽背的山",
+    "两岸齐腰的豆麦",
+    "月亮正下方，水面一片碎月光"
+   ],
+   "记号词": [
+    "mountains like the back of a leaping beast",
+    "waist-high broad-bean plants and wheat along both banks",
+    "its broken reflection on the water"
+   ],
+   "词": "A wide quiet canal at night in the 1910s Zhejiang countryside, with waist-high broad-bean plants and wheat along both banks, a dark rolling ridge of mountains like the back of a leaping beast behind, a big round cool ivory-white moon in the upper left and its broken reflection on the water.",
+   "设定图": "set/景_夜河.png"
+  },
+  "船上": {
+   "地点": "白篷船的船头",
+   "平面图": "船头朝左，白篷在右边，河面和豆田在后面；做饭时泥炉摆在船头正中（场景设定图是空船，没有炉子）",
+   "主光": "月亮在左上，炉火在正中下方",
+   "记号物": [
+    "奶白的拱篷和蓝补丁",
+    "绿船头一道红线",
+    "平平的木头船头板"
+   ],
+   "记号词": [
+    "canopy with one blue patch",
+    "bow pointing left with green paint and one red stripe",
+    "open wooden front deck"
+   ],
+   "词": "The open wooden front deck of a canal boat at night, the bow pointing left with green paint and one red stripe, the arched cream-white woven canopy with one blue patch on the right, moonlit water and bean fields behind, a big cool ivory-white moon in the upper left.",
+   "设定图": "set/景_船上.png"
+  },
+  "戏台": {
+   "地点": "赵庄临河的戏台",
+   "平面图": "远看戏台在正中偏左，月亮在它右上；近看戏台在右边。柱子插在水里，看戏的船挤在前面",
+   "主光": "台上的暖光从右往左照",
+   "记号物": [
+    "飞檐戏台，柱子立在水里",
+    "主楼檐下一排素色红灯笼，正好 11 盏",
+    "一片乌篷船"
+   ],
+   "记号词": [
+    "sweeping upturned eaves standing on posts in the water",
+    "exactly eleven plain round red lanterns along its roof edge",
+    "small black-canopied boats"
+   ],
+   "词": "A waterside opera stage in the 1910s Zhejiang water country at night: an open wooden pavilion with sweeping upturned eaves standing on posts in the water, exactly eleven plain round red lanterns along its roof edge, and a crowd of small black-canopied boats gathered before it, deep blue sky and a round moon above.",
+   "设定图": "key/12.png"
+  },
+  "豆田": {
+   "地点": "离平桥一里的岸边豆田",
+   "平面图": "田埂从左前往右后，船停在右后方，两块豆田一左一右",
+   "主光": "月亮在左上",
+   "记号物": [
+    "一条窄田埂",
+    "一排排豆棵",
+    "停在岸边的白篷船"
+   ],
+   "记号词": [
+    "one narrow earth path",
+    "neat rows of leafy bean plants",
+    "an empty canal boat with a cream-white canopy moored at the far right end of the path"
+   ],
+   "词": "A moonlit broad-bean field on a canal bank, neat rows of leafy bean plants with small black-and-white flowers on both sides of one narrow earth path, water shining behind, an empty canal boat with a cream-white canopy moored at the far right end of the path.",
+   "设定图": "set/景_豆田.png"
+  },
+  "窗台": {
+   "地点": "外婆家临河的窗",
+   "平面图": "木窗在中间，窗外是桥和河，碗和那一枝楝花在窗台上",
+   "主光": "早上太阳从右前方",
+   "记号物": [
+    "木格窗",
+    "窗外的石桥",
+    "窗外垂下来的苦楝花枝",
+    "窗台上放着一枝剪下来的楝花"
+   ],
+   "记号词": [
+    "open lattice shutters",
+    "the round stone bridge",
+    "a branch of violet chinaberry flowers hanging outside",
+    "one cut sprig of violet chinaberry blossoms lying on the sill"
+   ],
+   "词": "The wooden window sill of a whitewashed canal house in early morning, open lattice shutters, the round stone bridge, thin mist and pale water outside, a branch of violet chinaberry flowers hanging outside, one cut sprig of violet chinaberry blossoms lying on the sill.",
+   "设定图": "set/景_窗台.png"
+  }
+ },
+ "色彩": {
+  "傍晚": {
+   "档": "白天",
+   "块": [
+    "#7FB069",
+    "#F2C98A",
+    "#E4572E"
+   ],
+   "大面": "翠绿和灰绿",
+   "第二": "杏黄的天",
+   "点睛": "朱红",
+   "主光": "右后方低太阳，在桥后面",
+   "词": "Late-afternoon light from the right, low behind the bridge: more than half the picture in fresh layered greens and blue-green water, a third in soft apricot and violet-grey evening clouds, tiny precise accents of vermilion."
+  },
+  "月夜": {
+   "档": "夜",
+   "块": [
+    "#1F3E78",
+    "#2F7A78",
+    "#E4572E"
+   ],
+   "大面": "群青和钴蓝",
+   "第二": "青绿",
+   "点睛": "朱红",
+   "主光": "左上满月",
+   "词": "Moonlight from the upper left: more than half the picture in clear ultramarine and cobalt, a third in turquoise-green fields and water, one small accent of vermilion."
+  },
+  "戏台": {
+   "档": "夜",
+   "块": [
+    "#22407E",
+    "#D9573A",
+    "#F2B84B"
+   ],
+   "大面": "群青",
+   "第二": "朱红和玫瑰",
+   "点睛": "金黄",
+   "主光": "台上暖光",
+   "词": "More than half the picture in clear ultramarine night and violet water, a third in glowing vermilion and rose around the stage, reflected in broken flat ribbons on the water, small accents of gold."
+  },
+  "炉火": {
+   "档": "夜",
+   "块": [
+    "#234A80",
+    "#3E8A74",
+    "#F08A3C"
+   ],
+   "大面": "群青",
+   "第二": "青绿",
+   "点睛": "橙火",
+   "主光": "左上月亮加正中炉火",
+   "词": "Two lights only: cool pale-blue moonlight from the upper left and one small orange stove fire low in the centre lighting the near sides of the faces. More than half the picture in ultramarine and turquoise, small accents of orange and vermilion."
+  },
+  "桥头夜": {
+   "档": "夜",
+   "块": [
+    "#2A4A86",
+    "#6E6FA8",
+    "#F0A64A"
+   ],
+   "大面": "群青",
+   "第二": "灰紫",
+   "点睛": "琥珀灯",
+   "主光": "右上月亮加一盏灯笼",
+   "词": "Moonlight from the upper right and one small amber lantern: more than half the picture in ultramarine, a third in violet-grey stone and flowers, one accent of amber."
+  },
+  "清早": {
+   "档": "白天",
+   "块": [
+    "#A9D3C4",
+    "#F7E3BE",
+    "#E4572E"
+   ],
+   "大面": "淡青绿",
+   "第二": "奶白",
+   "点睛": "朱红和翠绿",
+   "主光": "右前方早太阳",
+   "词": "Clear early-morning light from the right front: more than half the picture in pale jade green and turquoise water, a third in warm cream walls and mist, tiny accents of vermilion and vivid bean green."
+  }
+ },
+ "分镜": [
+  {
+   "镜": 1,
+   "段": "1 天气",
+   "秒": 4,
+   "类": "空镜",
+   "景别": "大全",
+   "机位": "camera low over the water looking along the canal",
+   "角度": 0,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {},
+   "物": {},
+   "因": "起风了",
+   "果": "楝花落到水上",
+   "然": "最后一条船拐过河湾，水圈慢慢散开",
+   "背景线": "远处人家的烟囱冒着烟",
+   "惊喜": "桥洞里躲着一只白鹭",
+   "前景": "a spray of violet chinaberry flowers",
+   "起手": "水面很静，只有一点波纹",
+   "动作": "一阵风从右往左吹过来，紫色小花一朵接一朵落在水上，漾开小水圈",
+   "收尾": "花漂远了，水面又平下来",
+   "动的人": [],
+   "底": "傍晚的虫声和很远的锣鼓",
+   "点": [
+    "一阵风过树叶"
+   ],
+   "台词": [
+    {
+     "谁": "mama",
+     "说": "没有船，去不成啦。",
+     "情绪": "有点可惜，舍不得孩子失望",
+     "语气": "轻轻地哄，句尾往下落，不喊",
+     "节奏": "慢，“没有船”后面停一下",
+     "画外": true
+    }
+   ],
+   "图词": "The empty landing at dusk, tiny violet blossoms falling onto calm water and drawing thin white rings, one small distant boat disappearing round the bend, chimney smoke, a white egret resting under the bridge.",
+   "难度": "易"
+  },
+  {
+   "镜": 2,
+   "段": "2 等船",
+   "秒": 3,
+   "类": "主角",
+   "景别": "近",
+   "机位": "at the girl's eye level, three-quarter front",
+   "角度": 40,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {
+    "xiaohe": "中间，脸朝右下"
+   },
+   "物": {},
+   "因": "船都出去了",
+   "果": "新衣服白穿了",
+   "然": "她把头绳捻了又捻",
+   "背景线": "身后木桶里的水轻轻晃",
+   "惊喜": "她脚上的新布鞋并得整整齐齐",
+   "前景": "broad green iris leaves",
+   "起手": "{xiaohe}坐在石阶上低着头，两只手捻着辫子上的红头绳",
+   "动作": "她把头绳又转了两圈，肩膀慢慢往下塌",
+   "收尾": "她抬起眼睛看向右边的河湾",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "虫声",
+   "点": [
+    "很轻的一声叹气"
+   ],
+   "台词": [
+    {
+     "谁": "xiaohe",
+     "说": "唉……我也想去看戏。",
+     "情绪": "眼巴巴，有点委屈，不敢大声",
+     "语气": "自言自语，越说越小，“也”字重一点",
+     "节奏": "慢，“唉”就是那一口叹气，叹完停一下再说"
+    }
+   ],
+   "图词": "{xiaohe}, sitting alone on the stone steps, chin low, twisting the vermilion yarn of one braid between her fingers, disappointed little mouth, eyes looking down to the right at the empty water.",
+   "难度": "易",
+   "接": [
+    "所以",
+    1,
+    "没有船，去不成啦"
+   ]
+  },
+  {
+   "镜": 3,
+   "段": "2 等船",
+   "秒": 5,
+   "类": "别人",
+   "景别": "全",
+   "机位": "camera at child height on the steps looking up at the bridge",
+   "角度": 320,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {
+    "shuangxi": "桥上最前，朝左指",
+    "afa": "桥上第二，跑着",
+    "guisheng": "最前面的台阶上，扶着石栏",
+    "ayuan": "桥尾，抱着狗",
+    "gou": "阿圆怀里"
+   },
+   "物": {
+    "chuan": "空着靠岸"
+   },
+   "因": "八叔的船回来了",
+   "果": "双喜第一个看见",
+   "然": "一串孩子从桥上冲下来报信",
+   "背景线": "阿圆落在最后，两只手抱着狗，小狗摇着尾巴",
+   "惊喜": "水边开着一朵紫鸢尾",
+   "前景": "chinaberry branches",
+   "起手": "{shuangxi}趴在桥栏上，右手指着靠岸的船",
+   "动作": "他回过头，朝伙伴们使劲招左手，草帽往后滑，{guisheng}笑着往下蹦一级台阶",
+   "收尾": "几个人一起笑着往桥下看",
+   "动的人": [
+    "shuangxi",
+    "guisheng"
+   ],
+   "底": "虫声、水声",
+   "点": [
+    "一串光脚跑过石板"
+   ],
+   "台词": [
+    {
+     "谁": "shuangxi",
+     "说": "快看，船回来啦！",
+     "情绪": "又惊又喜，憋不住要报信",
+     "语气": "冲着桥下喊，“船”字最响，尾音上扬",
+     "节奏": "快，“快看”后面停一下"
+    }
+   ],
+   "图词": "On the stone bridge, {shuangxi}, pointing excitedly down at the water; behind him {afa}, puffing up the last step; {guisheng}, laughing on the front step with one hand on the stone rail; and last {ayuan}, hugging {gou}. Below them at the landing {chuan}. Each child in a different pose.",
+   "难度": "难",
+   "不在": {
+    "xiaohe": 2
+   }
+  },
+  {
+   "镜": 4,
+   "段": "2 等船",
+   "秒": 2.5,
+   "类": "手",
+   "景别": "特",
+   "机位": "close from the side",
+   "角度": 90,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {
+    "xiaohe": "只见背影：后脑、辫子和一点点侧脸",
+    "mama": "只见双手"
+   },
+   "物": {},
+   "因": "头绳捻松了",
+   "果": "妈妈重新系紧",
+   "然": "轻轻拍了一下",
+   "背景线": "楝花落在肩上",
+   "惊喜": "妈妈袖口有一粒白线补过的扣子",
+   "前景": "crisp violet blossoms",
+   "起手": "妈妈的两只手捏住松开的红头绳",
+   "动作": "手指绕一圈，拉紧，打成小小的结",
+   "收尾": "右手在辫子上轻轻拍一下",
+   "动的人": [
+    "mama"
+   ],
+   "底": "虫声",
+   "点": [
+    "线拉紧的沙沙声"
+   ],
+   "台词": [
+    {
+     "谁": "mama",
+     "说": "天黑了，谁划船呀？",
+     "情绪": "不放心，又不想扫兴",
+     "语气": "温柔地问，“谁”字重一点，尾音轻轻上扬",
+     "节奏": "中，“天黑了”后面停一下",
+     "画外": true
+    }
+   ],
+   "图词": "Seen from behind the shoulder of {xiaohe}, the two gentle hands of {mama}, tying the vermilion yarn into a small neat knot on the braid; only the woman's hands and lake-green sleeves are in the frame.",
+   "难度": "易"
+  },
+  {
+   "镜": 5,
+   "段": "2 等船",
+   "秒": 3.5,
+   "类": "别人",
+   "景别": "中",
+   "机位": "eye level, slightly from below",
+   "角度": 20,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {
+    "shuangxi": "中间，脸朝右",
+    "mama": "右边，脸朝左",
+    "waipo": "右边，挨着妈妈"
+   },
+   "物": {},
+   "因": "大人不放心",
+   "果": "双喜拍胸口",
+   "然": "外婆先笑了",
+   "背景线": "外婆用蒲扇挡着嘴",
+   "惊喜": "外婆鞋面上绣着一朵小红花",
+   "前景": "broad green iris leaves",
+   "起手": "{shuangxi}仰着脸站得笔直，左手握拳停在胸口前面",
+   "动作": "他的左手拳头往自己胸口咚地拍一下",
+   "收尾": "{waipo}举起蒲扇挡住笑，妈妈跟着松开眉头",
+   "动的人": [
+    "shuangxi",
+    "waipo"
+   ],
+   "底": "虫声",
+   "点": [
+    "拍胸口一声闷响"
+   ],
+   "台词": [
+    {
+     "谁": "shuangxi",
+     "说": "放心吧。包在我身上。",
+     "情绪": "镇定，稳重，像个小大人，想让妈妈放心，不兴奋",
+     "语气": "压低嗓门，沉着地说，不喊，“我”字咬重，句尾往下落",
+     "节奏": "中，“放心吧”后面停一下，后半句一个字一个字站稳"
+    }
+   ],
+   "图词": "{shuangxi}, standing very straight and thumping his chest with one fist, looking up to the right at {mama}, whose hand rests on her sleeve cuff, half worried and half amused; beside her {waipo}, hiding a laugh behind a round palm-leaf fan.",
+   "难度": "中",
+   "不在": {
+    "xiaohe": 4
+   }
+  },
+  {
+   "镜": 6,
+   "段": "2 等船",
+   "秒": 1.5,
+   "类": "手",
+   "景别": "特",
+   "机位": "low, close to the water",
+   "角度": 70,
+   "场景": "桥头",
+   "色": "傍晚",
+   "人": {
+    "shuangxi": "只见双手和竹篙"
+   },
+   "物": {},
+   "因": "双喜的竹篙顶住桥石",
+   "果": "船身一磕",
+   "然": "退后几尺，水涌起来",
+   "背景线": "青苔上滴着水",
+   "惊喜": "石缝里长着一棵小蕨",
+   "前景": "splashing water drops",
+   "起手": "两只手握紧竹篙，篙尖抵住桥石",
+   "动作": "两只手用力一推，竹篙弯了一点，水从石头边涌起来",
+   "收尾": "篙尖离开石头，带起一串水珠",
+   "动的人": [
+    "shuangxi"
+   ],
+   "底": "水声",
+   "点": [
+    "咚的一声木头碰石头"
+   ],
+   "台词": [],
+   "图词": "Two strong young hands of {shuangxi}, gripping a long bamboo pole and pushing its tip against a mossy bridge stone, water swelling up around it; only his hands and forearms are in the frame.",
+   "难度": "易"
+  },
+  {
+   "镜": 7,
+   "段": "3 夜航看戏",
+   "秒": 5,
+   "类": "主角",
+   "景别": "全",
+   "机位": "from the bank at water level, side view of the boat",
+   "角度": 0,
+   "场景": "桥头",
+   "色": "傍晚",
+   "行程": "去",
+   "动向": "左",
+   "人": {
+    "xiaohe": "船头最左，脸朝左",
+    "shuangxi": "船尾右边，摇橹",
+    "afa": "船中",
+    "guisheng": "船中，挨着阿发坐",
+    "ayuan": "篷下，抱着狗",
+    "gou": "阿圆怀里"
+   },
+   "物": {
+    "chuan": "载着孩子"
+   },
+   "变": "白篷船：孩子们已经跳上船，坐好了",
+   "因": "船出了桥洞",
+   "果": "小禾站到船头",
+   "然": "岸上的人越来越小",
+   "背景线": "{afa}和{guisheng}坐在船中，笑着用肩膀互相挤",
+   "惊喜": "船头前面的水上漂着一瓣楝花",
+   "前景": "tall reeds",
+   "起手": "白篷船刚从桥洞边撑出来，船头带着一点水纹",
+   "动作": "{shuangxi}身子往前一送，长橹推开水，船慢慢往左滑出去",
+   "收尾": "{xiaohe}扶着船头站稳，辫子往后飘",
+   "动的人": [
+    "shuangxi",
+    "xiaohe"
+   ],
+   "底": "潺潺水声",
+   "点": [
+    "橹吱呀一声"
+   ],
+   "台词": [],
+   "图词": "{chuan}, gliding from the bridge toward the left. At the bow on the far left {xiaohe}, standing and leaning forward to the left with shining eyes, the brightest figure; amidships {afa}, and {guisheng}, squeezing onto one bench; under the canopy {ayuan}, with {gou}; at the stern on the right {shuangxi}, leaning into the sculling oar.",
+   "难度": "难",
+   "接": [
+    "所以",
+    5,
+    "包在我身上"
+   ]
+  },
+  {
+   "镜": 8,
+   "段": "3 夜航看戏",
+   "秒": 3,
+   "类": "空镜",
+   "景别": "大全",
+   "机位": "high wide view over the fields",
+   "角度": 180,
+   "场景": "夜河",
+   "色": "月夜",
+   "行程": "去",
+   "动向": "左",
+   "人": {},
+   "物": {
+    "chuan": "载着孩子"
+   },
+   "因": "天黑了",
+   "果": "月亮升起来",
+   "然": "小船划开一条亮线",
+   "背景线": "远山一层一层往右退",
+   "惊喜": "田里一个稻草人戴着旧斗笠",
+   "前景": "moonlit bean leaves and small black-and-white flowers",
+   "起手": "月光铺在河上，水面轻轻起皱",
+   "动作": "小小的白篷船从右往左划过，身后拖出一条细细的亮线",
+   "收尾": "亮线慢慢合拢",
+   "动的人": [],
+   "底": "蛙声一片",
+   "点": [
+    "很远的橹声"
+   ],
+   "台词": [],
+   "图词": "Seen very small in the middle of the canal, {chuan}, with five tiny children aboard, one of them working the oar at the stern, moving left and drawing one thin bright line on the water, endless bean and wheat fields on both sides, a scarecrow in an old hat, the mountains like a leaping iron beast behind.",
+   "难度": "易",
+   "运镜": "镜头跟着小船慢慢往左移",
+   "接": [
+    "所以",
+    7,
+    "船慢慢往左滑出去"
+   ]
+  },
+  {
+   "镜": 9,
+   "段": "3 夜航看戏",
+   "秒": 4,
+   "类": "主角",
+   "景别": "近",
+   "机位": "from the front left at her eye level",
+   "角度": 300,
+   "场景": "船上",
+   "色": "月夜",
+   "行程": "去",
+   "动向": "左",
+   "人": {
+    "xiaohe": "中间偏左，脸朝左",
+    "guisheng": "后面篷下，坐着",
+    "afa": "后面篷下，坐着"
+   },
+   "物": {},
+   "因": "风里有豆麦的香",
+   "果": "她闭上眼闻",
+   "然": "肩膀松下来",
+   "背景线": "岸上的豆田往右退",
+   "惊喜": "一只萤火虫停在她的头绳上",
+   "前景": "the green bow with one red stripe",
+   "起手": "{xiaohe}趴在船边，闭着眼睛",
+   "动作": "风吹过来，她闭着嘴，用鼻子慢慢吸一口气，肩膀抬起来又松下去，发梢往右飘",
+   "收尾": "她睁开眼，嘴角往上弯",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "蛙声、水声",
+   "点": [
+    "一阵风"
+   ],
+   "台词": [],
+   "图词": "{xiaohe}, leaning her folded arms on the side of the bow, eyes closed, breathing in the night air with a tiny smile, face toward the left, loose hair blowing to the right, one small firefly resting on her vermilion yarn. Behind her, under the low white canopy, {guisheng} and {afa} sit side by side, small in the frame.",
+   "难度": "易",
+   "运镜": "镜头在船上跟着船一起往左走",
+   "不在": {
+    "shuangxi": 7,
+    "ayuan": 7,
+    "gou": 7
+   }
+  },
+  {
+   "镜": 10,
+   "段": "3 夜航看戏",
+   "秒": 2,
+   "类": "手",
+   "景别": "特",
+   "机位": "top-down onto the water",
+   "角度": 330,
+   "场景": "夜河",
+   "色": "月夜",
+   "行程": "去",
+   "动向": "左",
+   "人": {
+    "xiaohe": "只见一只手"
+   },
+   "物": {},
+   "因": "小禾的手指碰到水",
+   "果": "月亮碎了",
+   "然": "又慢慢圆回来",
+   "背景线": "水草顺着水弯",
+   "惊喜": "一条小鱼跟着手指",
+   "前景": "the wooden edge of the boat",
+   "起手": "一只小手的指尖刚碰到水面",
+   "动作": "手指往水里的月影上轻轻一划，月影散成一片片晃动的亮光",
+   "收尾": "手抬起来，滴下两滴水，水面平下来，月影又聚成圆的",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "水声",
+   "点": [
+    "两滴水"
+   ],
+   "台词": [],
+   "图词": "The small hand of {xiaohe}, dipping its fingertips into the round reflection of the moon, breaking it into flat ivory-white pieces, water weeds and one tiny silver fish below; only her hand and cream sleeve are in the frame.",
+   "难度": "易"
+  },
+  {
+   "镜": 11,
+   "段": "3 夜航看戏",
+   "秒": 2.5,
+   "类": "别人",
+   "景别": "中",
+   "机位": "side view along the deck",
+   "角度": 0,
+   "场景": "船上",
+   "色": "月夜",
+   "行程": "去",
+   "动向": "左",
+   "人": {
+    "guisheng": "中间，脸朝前",
+    "afa": "右边，嘴里叼着草",
+    "ayuan": "后面篷下长凳上，抱着狗",
+    "gou": "阿圆怀里"
+   },
+   "物": {},
+   "因": "风里有笛子",
+   "果": "桂生竖起耳朵",
+   "然": "大家都不说话了",
+   "背景线": "{afa}叼着的草在嘴边轻轻晃",
+   "惊喜": "缆绳盘成一圈，像只睡着的猫",
+   "前景": "a coil of rope",
+   "起手": "{guisheng}侧着身子，右手拢在大耳朵后面",
+   "动作": "他把脸转向左边，眼睛一下子亮起来，左手往左一指",
+   "收尾": "{afa}也停下来，两个人一起看着左边",
+   "动的人": [
+    "guisheng",
+    "afa"
+   ],
+   "底": "水声",
+   "点": [
+    "很远很细的一声竹笛"
+   ],
+   "台词": [
+    {
+     "谁": "guisheng",
+     "说": "你们听，是笛子！",
+     "情绪": "突然听见，又惊又喜，怕把声音吵跑",
+     "语气": "压着嗓子，“听”字短而清楚，“笛子”带着兴奋",
+     "节奏": "快，“听”后面停半拍"
+    }
+   ],
+   "图词": "{guisheng}, cupping one hand behind his big ear and listening toward the left; on the right {afa}, frozen with a grass stalk in his mouth; a thick rope lies coiled on the deck in front of them like a sleeping cat. Behind them on the long bench under the canopy {ayuan} hugs {gou} on her lap, small in the frame.",
+   "难度": "中",
+   "不在": {
+    "xiaohe": 9,
+    "shuangxi": 13
+   }
+  },
+  {
+   "镜": 12,
+   "段": "3 夜航看戏",
+   "秒": 3,
+   "类": "空镜",
+   "景别": "大全",
+   "机位": "from the dark water far away",
+   "角度": 0,
+   "场景": "戏台",
+   "色": "戏台",
+   "行程": "去",
+   "动向": "左",
+   "人": {},
+   "物": {},
+   "因": "船转过河湾",
+   "果": "戏台亮在水上",
+   "然": "红光铺过来，一直到船边",
+   "背景线": "小船上的渔火一直亮着，跟着水轻轻晃",
+   "惊喜": "戏台上一排小人影，各摆各的姿势",
+   "前景": "dark reeds framing the left and right edges",
+   "起手": "整座戏台亮在水上，两边芦苇压着画面的边",
+   "动作": "船往前走，两边的芦苇慢慢往外滑出画面，倒影一条一条晃",
+   "收尾": "倒影慢慢稳下来",
+   "动的人": [],
+   "底": "隔着水的锣鼓，闷闷的",
+   "点": [
+    "竹笛"
+   ],
+   "台词": [],
+   "图词": "The far opera stage glowing like a fairy pavilion floating on the dark water, wrapped in rosy light, its long broken reflection reaching toward us, tiny boat lamps scattered around, tiny figures only as simple shapes.",
+   "难度": "易",
+   "运镜": "镜头在船头跟着船慢慢往前",
+   "接": [
+    "所以",
+    11,
+    "你们听，是笛子"
+   ]
+  },
+  {
+   "镜": 13,
+   "段": "3 夜航看戏",
+   "秒": 5,
+   "类": "别人",
+   "景别": "全",
+   "机位": "from behind the boats looking up at the stage",
+   "角度": 200,
+   "场景": "戏台",
+   "色": "戏台",
+   "人": {
+    "wusheng": "台上正中，翻筋斗",
+    "shuangxi": "中间白篷船上，数数",
+    "afa": "白篷船上，双喜旁边",
+    "ayuan": "阿发肩上",
+    "liuyi": "最左边自己的小船上，仰头"
+   },
+   "物": {
+    "chuan": "载着孩子"
+   },
+   "因": "武生翻起筋斗",
+   "果": "一船一船的人仰起头",
+   "然": "落地跺脚，大家叫好",
+   "背景线": "别的船都停在原地，跟着水轻轻晃，孩子们的船一直在最前面",
+   "惊喜": "有只猫也蹲在乌篷顶上看",
+   "前景": "the curved top of a black boat canopy with a cat on it",
+   "起手": "{wusheng}正翻在半空，头朝下",
+   "动作": "他翻完落地，跺一脚，两根长翎子弹起来",
+   "收尾": "{liuyi}举起手叫好，翎子还在晃",
+   "动的人": [
+    "wusheng",
+    "liuyi"
+   ],
+   "底": "锣鼓和人声",
+   "点": [
+    "跺脚一声"
+   ],
+   "台词": [],
+   "图词": "On the bright stage at the right {wusheng}, caught upside-down in the middle of a somersault; below at the far left {liuyi}, alone in his own tiny narrow boat with one arm raised and a long bamboo pole in the other hand; in the middle, seen from behind and the side, {chuan}; standing on its deck {shuangxi}, counting on his fingers, and {afa}, carrying {ayuan} on his shoulders, all looking up.",
+   "难度": "难",
+   "不在": {
+    "xiaohe": 14,
+    "guisheng": 14,
+    "gou": 14
+   }
+  },
+  {
+   "镜": 14,
+   "段": "3 夜航看戏",
+   "秒": 3,
+   "类": "主角",
+   "景别": "近",
+   "机位": "from the stage side, facing the children",
+   "角度": 20,
+   "场景": "戏台",
+   "色": "戏台",
+   "人": {
+    "xiaohe": "白篷船板上，中间，脸朝右上",
+    "ayuan": "靠在小禾腿上睡着",
+    "gou": "挨着小禾，趴在船板上睡着",
+    "shuangxi": "右后边横板上，背影，看戏",
+    "afa": "右后边横板上，背影，看戏",
+    "guisheng": "右后边横板上，背影，看戏"
+   },
+   "物": {
+    "chuan": "载着孩子"
+   },
+   "因": "老旦坐下唱个没完，男孩子们还伸着脖子看",
+   "果": "小禾打了个大哈欠",
+   "然": "发现阿圆早睡着了",
+   "背景线": "{gou}睡着，耳朵抖一下",
+   "惊喜": "阿圆手里还攥着半块米糕",
+   "前景": "the wooden boat rail",
+   "起手": "{xiaohe}用一只手挡着嘴，哈欠刚打到一半",
+   "动作": "她把哈欠打完，手放下来，使劲眨两下眼睛",
+   "收尾": "她低头看睡着的{ayuan}，轻轻笑了",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "拖长的唱腔，隔着水",
+   "点": [
+    "哈欠声"
+   ],
+   "台词": [],
+   "图词": "Sitting on the deck of {chuan}: {xiaohe}, covering a big yawn with one hand, rosy stage light on one side of her face; asleep against her lap {ayuan}, still holding half a rice cake, and on the plank at her other side {gou}, curled up asleep. At the back right, {shuangxi}, {afa} and {guisheng} sit in a row on a cross plank with their backs to us, watching the stage.",
+   "难度": "中"
+  },
+  {
+   "镜": 15,
+   "段": "4 偷豆",
+   "秒": 3.5,
+   "类": "空镜",
+   "景别": "大全",
+   "机位": "from behind the boat looking back at the stage",
+   "角度": 180,
+   "场景": "夜河",
+   "色": "戏台",
+   "行程": "回",
+   "动向": "右",
+   "人": {},
+   "物": {
+    "chuan": "载着孩子"
+   },
+   "因": "船往回走",
+   "果": "戏台缩成一团红",
+   "然": "月亮更白了",
+   "背景线": "两岸的豆田往左退",
+   "惊喜": "船像一条大白鱼，篷是背",
+   "前景": "wheat ears",
+   "起手": "戏台的红光远远亮在左边",
+   "动作": "白篷船一直在画面右边，往右飞快地划，船头分开白白的浪花",
+   "收尾": "船越走越快，戏台的红光越来越远",
+   "动的人": [],
+   "底": "激水声",
+   "点": [
+    "橹声变快"
+   ],
+   "台词": [
+    {
+     "谁": "guisheng",
+     "说": "肚子咕咕叫啦。",
+     "情绪": "饿了，可怜巴巴又好笑",
+     "语气": "拖着调子撒赖，“咕咕”两个字最好玩",
+     "节奏": "中，“咕咕”拖长一点",
+     "画外": true
+    },
+    {
+     "谁": "shuangxi",
+     "说": "咱们摘豆子吃！",
+     "情绪": "一下子有了主意，高兴",
+     "语气": "干脆，压低一点招呼伙伴，“豆子”最亮",
+     "节奏": "快，一口气说完",
+     "画外": true
+    }
+   ],
+   "图词": "{chuan}, with five tiny children aboard, one of them working the oar at the stern, seen small from the side and speeding to the right like a big white fish through crisp white wave shapes, while far behind on the left the opera stage is only a small rosy glow on the water.",
+   "难度": "中",
+   "运镜": "镜头跟着船往右移，船始终在画面里",
+   "接": [
+    "所以",
+    14,
+    "把哈欠打完"
+   ]
+  },
+  {
+   "镜": 17,
+   "段": "4 偷豆",
+   "秒": 5,
+   "类": "别人",
+   "景别": "中",
+   "机位": "from between the bean rows at child height",
+   "角度": 0,
+   "场景": "豆田",
+   "色": "月夜",
+   "人": {
+    "afa": "中间，摸豆荚",
+    "guisheng": "右边，脸朝阿发",
+    "shuangxi": "左边，猫着腰"
+   },
+   "物": {
+    "dou": "长在地里"
+   },
+   "因": "大家饿了",
+   "果": "阿发两块田都摸一摸",
+   "然": "一拍大腿，偷自己家的",
+   "背景线": "{shuangxi}猫着腰看有没有人来",
+   "惊喜": "豆田里有只青蛙瞪着他们",
+   "前景": "large bean leaves with a small green frog",
+   "起手": "{afa}蹲在田埂上，一只手举着一个肥豆荚",
+   "动作": "他掂了掂手里的豆荚，搓搓后脑勺，然后指着右边的田",
+   "收尾": "他咧开嘴笑，{guisheng}高兴得踮起脚，伸手去够豆荚",
+   "动的人": [
+    "afa",
+    "guisheng"
+   ],
+   "底": "虫声、蛙声",
+   "点": [
+    "叶子沙沙"
+   ],
+   "台词": [
+    {
+     "谁": "afa",
+     "说": "偷我家的，我家的大！",
+     "情绪": "大方，因为想明白了而得意",
+     "语气": "憨憨的，“大”字拖开，最响",
+     "节奏": "慢，“我家的”后面停一下"
+    }
+   ],
+   "图词": "Squatting on the narrow path {afa}, proudly holding up a fat pod while his other hand compares {dou}; on the right {guisheng}, on tiptoe with delight; on the left {shuangxi}, crouching and peeking over the plants as a lookout.",
+   "难度": "难",
+   "接": [
+    "所以",
+    15,
+    "咱们摘豆子吃"
+   ]
+  },
+  {
+   "镜": 18,
+   "段": "4 偷豆",
+   "秒": 1.5,
+   "类": "手",
+   "景别": "特",
+   "机位": "close, from the side",
+   "角度": 60,
+   "场景": "豆田",
+   "色": "月夜",
+   "人": {
+    "guisheng": "只见双手"
+   },
+   "物": {
+    "dou": "带荚"
+   },
+   "变": "罗汉豆：长在地里→摘下来，这一镜就在摘",
+   "因": "阿发说了摘自家的，桂生头一个动手掰",
+   "果": "豆荚断下来",
+   "然": "衣兜鼓起来",
+   "背景线": "豆叶弹回去，抖下露水",
+   "惊喜": "豆花是黑白两色的",
+   "前景": "dew on bean leaves",
+   "起手": "右手刚把一个肥豆荚掰断",
+   "动作": "叶子弹回去晃两下，右手把豆荚放进兜起来的衣襟里",
+   "收尾": "衣襟往下一沉，手停在豆荚堆上",
+   "动的人": [
+    "guisheng"
+   ],
+   "底": "虫声",
+   "点": [
+    "啪的一声脆响"
+   ],
+   "台词": [],
+   "图词": "The quick hands of {guisheng}, snapping {dou} from the stem and dropping them into the held-up front of his violet jacket, dew drops flying; only his hands and jacket are in the frame.",
+   "难度": "易"
+  },
+  {
+   "镜": 16,
+   "段": "4 偷豆",
+   "秒": 3.5,
+   "类": "别人",
+   "景别": "中",
+   "机位": "low from the water",
+   "角度": 30,
+   "场景": "夜河",
+   "色": "月夜",
+   "行程": "回",
+   "动向": "右",
+   "人": {
+    "liuyi": "中间，脸朝左前"
+   },
+   "物": {},
+   "因": "六一公公也看完戏回家，听见岸上豆荚啪啪响",
+   "果": "他停了船，看见是自家孙子带头偷豆",
+   "然": "他不骂，笑着敲敲船边，叫孩子们慢点",
+   "背景线": "他的小船被水推得一晃一晃",
+   "惊喜": "船头鱼篓里探出一条鱼尾巴",
+   "前景": "white crescent-shaped ripples",
+   "起手": "{liuyi}握着竹竿站在船上，张着嘴笑",
+   "动作": "他把竹竿在船边敲两下，笑得胡子一抖一抖",
+   "收尾": "小船跟着浪晃了两晃",
+   "动的人": [
+    "liuyi"
+   ],
+   "底": "水轻轻拍船",
+   "点": [
+    "竹竿敲船边两声"
+   ],
+   "台词": [
+    {
+     "谁": "liuyi",
+     "说": "慢点摘，别摔着！",
+     "情绪": "早看见了，不生气，觉得孩子们好玩",
+     "语气": "乐呵呵地招呼，低沉，带笑，不凶不喊",
+     "节奏": "慢，“慢点摘”后面停一下"
+    }
+   ],
+   "图词": "{liuyi}, standing in a tiny narrow boat on the moonlit river, knocking his bamboo pole on the boat side and laughing toward the left, a fish tail sticking out of his basket.",
+   "难度": "中"
+  },
+  {
+   "镜": 19,
+   "段": "4 偷豆",
+   "秒": 2,
+   "类": "手",
+   "景别": "特",
+   "机位": "top-down",
+   "角度": 300,
+   "场景": "船上",
+   "色": "月夜",
+   "人": {
+    "xiaohe": "只见双手"
+   },
+   "物": {
+    "dou": "剥好",
+    "wan": "装生豆"
+   },
+   "变": "罗汉豆：带荚→剥好，这一镜就在剥",
+   "因": "豆摘回来了，锅还没架、火还没生；小禾的拇指一挤",
+   "果": "豆子蹦出来",
+   "然": "有一颗滚到狗鼻子前",
+   "背景线": "月光在水面上一闪一闪",
+   "惊喜": "碗上画着一条小蓝鱼",
+   "前景": "empty pods in a heap",
+   "起手": "两只手捏着一个掰开的豆荚，豆子还在荚里",
+   "动作": "拇指往下一推，两颗豆子一前一后蹦进碗里",
+   "收尾": "一颗豆子在碗边转半圈停住",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "水声、火声",
+   "点": [
+    "豆子落碗，叮"
+   ],
+   "台词": [],
+   "图词": "The small hands of {xiaohe}, squeezing open a pod so that {dou} drop into {wan}, which stands on the wooden deck in moonlight beside the unlit clay stove, with no pot on it yet; only her hands and cream sleeves are in the frame.",
+   "难度": "易"
+  },
+  {
+   "镜": 20,
+   "段": "4 偷豆",
+   "秒": 2.5,
+   "类": "别人",
+   "景别": "近",
+   "机位": "low beside the stove",
+   "角度": 90,
+   "场景": "船上",
+   "色": "炉火",
+   "人": {
+    "shuangxi": "中间，脸朝炉口",
+    "xiaohe": "右后方木板后面，看着他",
+    "gou": "小禾旁边，坐着",
+    "guisheng": "后面，剥豆",
+    "afa": "后面，剥豆",
+    "ayuan": "后面，剥豆"
+   },
+   "物": {
+    "guo": "刚生火"
+   },
+   "因": "铁锅架上了，水也倒了，柴有点潮",
+   "果": "双喜鼓起腮帮子吹",
+   "然": "火一下亮了，鼻尖一道黑",
+   "背景线": "白烟往右飘",
+   "惊喜": "草帽边上烤焦了一小块",
+   "前景": "a coil of rope",
+   "起手": "{shuangxi}趴在船板上，鼓着两个腮帮子对着炉口",
+   "动作": "他呼地吹出一口气，腮帮子瘪下去，火苗往上一蹿，照亮他的脸",
+   "收尾": "他得意地抹一下鼻子，那道黑抹得更宽了",
+   "动的人": [
+    "shuangxi"
+   ],
+   "底": "水声",
+   "点": [
+    "呼的一口气",
+    "柴噼啪"
+   ],
+   "台词": [],
+   "图词": "{shuangxi}, lying low with cheeks puffed like a frog, blowing into the mouth of {guo}, warm orange light on the front of his face and a black soot smear on his nose. A little behind him {xiaohe} and {gou}, watching quietly, small in the frame. Further back {guisheng}, {afa} and {ayuan} sit in a small ring shelling beans, small in the frame.",
+   "难度": "中",
+   "接": [
+    "所以",
+    19,
+    "两颗豆子一前一后蹦进碗里"
+   ]
+  },
+  {
+   "镜": 21,
+   "段": "5 吃豆",
+   "秒": 8,
+   "类": "主角",
+   "景别": "中",
+   "机位": "slightly from above, circling the pot at child height",
+   "角度": 0,
+   "场景": "船上",
+   "色": "炉火",
+   "人": {
+    "xiaohe": "正中偏左，脸朝锅",
+    "shuangxi": "最右，盘腿",
+    "afa": "右边",
+    "guisheng": "正中，坐在锅后面",
+    "ayuan": "最左，两只手张着",
+    "gou": "阿圆旁边，歪头"
+   },
+   "物": {
+    "dou": "煮熟",
+    "guo": "煮着豆"
+   },
+   "变": "罗汉豆：剥好→煮熟，在锅里煮过；泥炉和铁锅：刚生火→煮着豆",
+   "因": "豆熟了",
+   "果": "大家伸手去撮，烫得换手",
+   "然": "谁都不说话，只有嚼豆子的声音",
+   "背景线": "船没人摇，自己在月亮底下漂",
+   "惊喜": "阿圆够不着豆，两只手张得大大的",
+   "前景": "a heap of green pods",
+   "起手": "一圈孩子围着锅，小禾、阿发、双喜手里已经捏着一颗煮熟的青豆，锅里热气往上冒",
+   "动作": "{xiaohe}对着手里那颗豆吹两下，放进嘴里，手空了，闭上嘴嚼，眼睛一下子睁圆；穿紫衣的男孩烫得直甩手指，胖男孩鼓着腮帮子嚼，戴草帽的男孩把豆丢进嘴里",
+   "收尾": "她慢慢嚼，眯起眼睛笑，肩膀松下来；{ayuan}坐在原地，张着两只小手望着她，小狗摇两下尾巴",
+   "动的人": [
+    "xiaohe",
+    "ayuan"
+   ],
+   "底": "水轻轻拍船",
+   "点": [
+    "孩子吹气的呼呼声",
+    "豆子烫嘴的嘶哈",
+    "嚼豆子的轻响",
+    "小女孩卡通童声一声满足的“嗯”",
+    "火星噼啪"
+   ],
+   "台词": [],
+   "图词": "Five children sitting in a close ring around {guo}, eating {dou} with their fingers under the moon. Centre-left and brightest {xiaohe}, eyes wide with delight, a bean at her lips; far left {ayuan}, reaching with both hands, beside {gou}, head tilted; behind in the middle {guisheng}, fingers at his mouth; right {afa}, cheeks bulging; far right {shuangxi}, sitting cross-legged with soot on his nose.",
+   "难度": "难",
+   "接": [
+    "所以",
+    20,
+    "火苗往上一蹿"
+   ]
+  },
+  {
+   "镜": 22,
+   "段": "5 吃豆",
+   "秒": 3,
+   "类": "主角",
+   "景别": "近",
+   "机位": "from her right side, close",
+   "角度": 60,
+   "场景": "船上",
+   "色": "炉火",
+   "人": {
+    "xiaohe": "中间，低头看手",
+    "ayuan": "后面，抱着狗",
+    "gou": "阿圆怀里",
+    "guisheng": "后面坐着",
+    "afa": "后面坐着",
+    "shuangxi": "后面坐着"
+   },
+   "物": {
+    "dou": "箬叶包着"
+   },
+   "变": "罗汉豆：煮熟→箬叶包着，小禾自己包的",
+   "因": "豆吃完了，铁锅已经端下来收好，炉子里还剩一点火；她想起一个人",
+   "果": "把最大的几颗包进箬叶",
+   "然": "用自己的头绳扎好了",
+   "背景线": "身后几个孩子的影子在白篷上晃",
+   "惊喜": "她自己左边那根辫子松开了，那根头绳扎在豆包上；右边戴花那根的红绳还在",
+   "前景": "one long bamboo leaf",
+   "起手": "{xiaohe}双手捧着扎好的豆包，低头看着",
+   "动作": "她用拇指把红头绳的结按紧，慢慢把豆包往胸口收",
+   "收尾": "她双手把豆包贴在胸口",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "水声",
+   "点": [
+    "豆包贴上衣服，沙的一声"
+   ],
+   "台词": [
+    {
+     "谁": "xiaohe",
+     "说": "妈妈还在等我呢。",
+     "情绪": "突然想起来，心里软软的",
+     "语气": "小声自言自语，越说越轻",
+     "节奏": "慢，“妈妈”后面停一下",
+     "画外": true
+    }
+   ],
+   "图词": "{xiaohe}, one braid loop now loose because she has used its yarn, holding {dou} up in front of her chest with both hands, looking down at it with a small happy smile, firelight on her cheek. Behind her under the canopy {ayuan} hugs {gou}, with {guisheng}, {afa} and {shuangxi} seated close together, small in the frame.",
+   "难度": "中"
+  },
+  {
+   "镜": 23,
+   "段": "6 桥头和清早",
+   "秒": 4,
+   "类": "别人",
+   "景别": "全",
+   "机位": "from the water looking at the bridge foot",
+   "角度": 0,
+   "场景": "桥头",
+   "色": "桥头夜",
+   "人": {
+    "mama": "右边桥脚，脸朝左"
+   },
+   "物": {
+    "denglong": "快烧完"
+   },
+   "因": "小禾在船上惦记她，她也正在桥头等",
+   "果": "妈妈还站在桥脚",
+   "然": "听见橹声，把灯笼举高",
+   "背景线": "楝花落了她一肩",
+   "惊喜": "石阶上放着小禾的一件外衣",
+   "前景": "the bow tip of the returning boat on the left",
+   "起手": "{mama}站在桥脚，提着灯笼朝左边望",
+   "动作": "她身子往前探一点，右手把灯笼慢慢举高",
+   "收尾": "灯笼一直亮着，轻轻晃一下，她的肩膀松下来",
+   "动的人": [
+    "mama"
+   ],
+   "底": "虫声，很静",
+   "点": [
+    "很远的橹声"
+   ],
+   "台词": [],
+   "图词": "Alone on the bottom step beside the bridge {mama}, lifting {denglong} toward the left, violet petals on her shoulders, a child's folded coat on the step beside her, the sleeping village dark behind.",
+   "难度": "中",
+   "接": [
+    "所以",
+    22,
+    "妈妈还在等我呢"
+   ]
+  },
+  {
+   "镜": 24,
+   "段": "6 桥头和清早",
+   "秒": 6,
+   "类": "主角",
+   "景别": "近",
+   "机位": "side view, at the girl's eye level",
+   "角度": 30,
+   "场景": "桥头",
+   "色": "桥头夜",
+   "人": {
+    "xiaohe": "左边，脸朝右上",
+    "mama": "右边，蹲下，脸朝左"
+   },
+   "物": {
+    "dou": "箬叶包着",
+    "denglong": "快烧完"
+   },
+   "因": "小禾递过来一个豆包",
+   "果": "妈妈到嘴边的责怪没说",
+   "然": "她尝了一颗",
+   "背景线": "灯笼里的蜡烛一直亮着，火苗轻轻晃",
+   "惊喜": "豆包上扎的正是她左边辫子上解下来的头绳：左边辫子松着，右边戴花那根还系着红绳",
+   "前景": "violet chinaberry flowers",
+   "起手": "{xiaohe}把豆包举到{mama}面前",
+   "动作": "{mama}愣了半拍，接过来，拈一颗放进嘴里",
+   "收尾": "她弯起眼睛，伸手把小女孩松了的辫子拢到耳后",
+   "动的人": [
+    "xiaohe",
+    "mama"
+   ],
+   "底": "虫声",
+   "点": [
+    "蜡烛噗地一跳"
+   ],
+   "台词": [
+    {
+     "谁": "xiaohe",
+     "说": "妈妈，给你留的。",
+     "情绪": "困了还惦记着，心里暖，有点小骄傲",
+     "语气": "轻轻地献宝，声音还是亮亮的小女孩声",
+     "节奏": "慢，困困的，一个字一个字拖着说，“妈妈”后面停一下"
+    },
+    {
+     "谁": "mama",
+     "说": "嗯，真甜。",
+     "情绪": "愣一下，鼻子有点酸，又笑了",
+     "语气": "刚咽下豆子，说得很轻",
+     "节奏": "慢，“嗯”后面停一下"
+    }
+   ],
+   "图词": "On the left {xiaohe}, one braid loop loose, holding up with both hands {dou}; on the right crouching to her height {mama}, her surprised face softening, {denglong} standing on the step between them, its handle still tied to it by a red cord and leaning on the step; behind them the side wall of the middle house with its one small window.",
+   "难度": "难"
+  },
+  {
+   "镜": 25,
+   "段": "6 桥头和清早",
+   "秒": 6,
+   "类": "主角",
+   "景别": "中",
+   "机位": "from the landing, over the water",
+   "角度": 330,
+   "场景": "桥头",
+   "色": "清早",
+   "人": {
+    "xiaohe": "左边石阶上，脸朝右",
+    "liuyi": "右边小船上，脸朝左",
+    "yazi": "两人中间的水上"
+   },
+   "物": {
+    "wan": "装熟豆",
+    "dou": "煮熟"
+   },
+   "变": "罗汉豆和蓝边大碗：第二天早上，六一公公家新煮的一碗",
+   "因": "昨晚看见孩子们偷豆的六一公公，第二天卖豆回来",
+   "果": "他一点不生气，还送来一碗",
+   "然": "小禾心虚地点点头",
+   "背景线": "{yazi}在船边的水里慢慢往右游",
+   "惊喜": "公公背后挂着一顶大草帽，比小禾的脸还大",
+   "前景": "wet green iris leaves",
+   "起手": "{liuyi}和{xiaohe}两个人一起捧着那只大碗",
+   "动作": "{liuyi}松开手，{xiaohe}把碗抱稳，点一下头",
+   "收尾": "{liuyi}翘起大拇指，胡子笑得一抖",
+   "动的人": [
+    "liuyi",
+    "xiaohe"
+   ],
+   "底": "鸟叫、水声",
+   "点": [
+    "小船碰一下石阶"
+   ],
+   "台词": [
+    {
+     "谁": "liuyi",
+     "说": "昨晚的豆，好吃吗？",
+     "情绪": "早就知道了，故意逗孩子，不生气",
+     "语气": "眯着眼笑，尾音往上挑",
+     "节奏": "慢，“昨晚的豆”后面停一下",
+     "指": 16
+    },
+    {
+     "谁": "xiaohe",
+     "说": "好……好吃。",
+     "情绪": "被抓包，心虚，脸红",
+     "语气": "结结巴巴，越说越小",
+     "节奏": "慢，第一个“好”后面顿住"
+    }
+   ],
+   "图词": "Early morning. On the right in a little flat boat {liuyi}, bending to hand over {wan} with {dou}; on the lowest step at the left {xiaohe}, receiving it with both hands, a guilty little smile; between them {yazi}.",
+   "难度": "难",
+   "接": [
+    "所以",
+    16,
+    "慢点摘，别摔着"
+   ]
+  },
+  {
+   "镜": 26,
+   "段": "6 桥头和清早",
+   "秒": 3.5,
+   "类": "主角",
+   "景别": "中",
+   "机位": "from outside the window looking in",
+   "角度": 180,
+   "场景": "窗台",
+   "色": "清早",
+   "人": {
+    "xiaohe": "中间，托着腮，脸朝左"
+   },
+   "物": {
+    "dou": "煮熟",
+    "wan": "装熟豆"
+   },
+   "因": "她又吃了一颗",
+   "果": "好吃，但不是昨晚那个味道",
+   "然": "她看着桥发呆",
+   "背景线": "窗外薄雾慢慢散",
+   "惊喜": "她头上换成了一根新的红头绳",
+   "前景": "the lattice shutter edge",
+   "起手": "{xiaohe}趴在窗台上，嚼着一颗豆",
+   "动作": "她慢慢停下来，歪一下头，看向河上",
+   "收尾": "她托着腮，轻轻笑了",
+   "动的人": [
+    "xiaohe"
+   ],
+   "底": "鸟叫",
+   "点": [
+    "远处一声橹"
+   ],
+   "台词": [
+    {
+     "谁": "xiaohe",
+     "说": "还是昨晚的，最好吃。",
+     "情绪": "想着昨晚，舍不得，又有点甜",
+     "语气": "托着腮自言自语，轻轻的，“最”字重一点",
+     "节奏": "慢，“昨晚的”后面停一下",
+     "画外": true,
+     "指": 21
+    }
+   ],
+   "图词": "Framed by the open window {xiaohe}, chin in one hand, chewing slowly and gazing dreamily left toward the canal; in front of her on the sill {wan} with {dou}.",
+   "难度": "易"
+  },
+  {
+   "镜": 27,
+   "段": "6 桥头和清早",
+   "秒": 2.5,
+   "类": "空镜",
+   "景别": "特",
+   "机位": "close on the sill, water beyond",
+   "角度": 0,
+   "场景": "窗台",
+   "色": "清早",
+   "人": {},
+   "物": {
+    "dou": "煮熟",
+    "wan": "装熟豆"
+   },
+   "因": "人走开了",
+   "果": "豆还冒着一点热气",
+   "然": "一朵楝花落进碗边",
+   "背景线": "白篷船在窗外跟着水轻轻起伏",
+   "惊喜": "空箬叶压在碗底，还扎着那根红头绳",
+   "前景": "the flat wooden sill",
+   "起手": "碗里的热气往上飘",
+   "动作": "另有一朵紫色小花从左上方慢慢飘落下来，停在碗边",
+   "收尾": "热气越来越淡，晨光照在碗沿上",
+   "动的人": [],
+   "底": "鸟叫、水声",
+   "点": [
+    "竹笛两个音，断了"
+   ],
+   "台词": [],
+   "图词": "On the sunlit sill {wan} with {dou}, an unfolded bamboo leaf with vermilion yarn tucked under it, the cut sprig lying on the sill, one more single violet blossom landing by the rim, the white-canopied boat resting on the misty water beyond.",
+   "难度": "易"
+  }
+ ],
+ "配乐": {
+  "主题": "四小节，像小孩哼的一句，最后一个音往上",
+  "乐器": [
+   "竹笛",
+   "尼龙弦吉他",
+   "一点钢片琴"
+  ],
+  "进": 0,
+  "静默": [
+   [
+    65.0,
+    73.0
+   ]
+  ],
+  "提示词": "Original instrumental for a hand-drawn slice-of-life animation. Solo bamboo flute, nylon-string guitar, a few celesta notes. One simple hummable four-bar melody, childlike, ending on a rising note. 76 bpm. Structure: 0-15s guitar alone; 15-40s flute joins, gentle boat-rocking rhythm; 40-55s liveliest, light hand percussion; around 60s almost silent, single soft guitar notes far apart; 70-85s full melody, warm; last 8s solo flute, only the first two notes, rings out. No vocals."
+ },
+ "花费": {
+  "预算": 0,
+  "记录": [
+   {
+    "镜": 21,
+    "动作": "{xiaohe}对着手里那颗豆吹两下，放进嘴里，手空了，闭上嘴嚼，眼睛一下子睁圆；穿紫衣的男孩烫得直甩手指，胖男孩鼓着腮帮子嚼，戴草帽的男孩把豆丢进嘴里",
+    "秒": 8,
+    "积分": 345,
+    "能用秒": 6,
+    "毛病": "4～6 秒太静；小禾尝到豆的反应弱；紫衣男孩没甩手；船不晃"
+   }
+  ]
+ }
+}
